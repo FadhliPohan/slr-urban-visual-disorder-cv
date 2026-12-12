@@ -1,0 +1,21 @@
+{
+  "n_total": 32,
+  "observed_agreement_all": 0.7812,
+  "cohens_kappa_all": 0.5692,
+  "n_definite_non_ragu": 20,
+  "observed_agreement_definite": 0.9,
+  "cohens_kappa_definite": 0.7333,
+  "n_ragu_borderline": 12,
+  "ragu_owner_inc": 7,
+  "ragu_owner_exc": 5,
+  "n_disagreements": 7,
+  "disagreement_ids": [
+    "R007",
+    "R014",
+    "R030",
+    "R052",
+    "R065",
+    "R069",
+    "R095"
+  ]
+}

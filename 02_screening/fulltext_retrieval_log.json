@@ -1,0 +1,370 @@
+[
+  {
+    "id_rekaman": "R002",
+    "status": "LOCAL_CACHE",
+    "detail": "Docs/literature/J031.md",
+    "doi": "10.1016/j.xpro.2023.102778",
+    "jurnal": "STAR Protocols",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R003",
+    "status": "PDF_OK",
+    "detail": "R003_Toaha2022.pdf (24p)",
+    "doi": "10.1016/j.image.2022.116857",
+    "jurnal": "Signal Processing: Image Communication",
+    "oa_status": "green"
+  },
+  {
+    "id_rekaman": "R004",
+    "status": "OA_TEXT_OK",
+    "detail": "PMC_HTML 13493999 (114165 chars)",
+    "doi": "10.1038/s41598-026-63974-2",
+    "jurnal": "Scientific Reports",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R007",
+    "status": "PDF_OK",
+    "detail": "R007_DelaPuente2026.pdf (22p)",
+    "doi": "10.1016/j.cag.2026.104740",
+    "jurnal": "Computers and Graphics",
+    "oa_status": "green"
+  },
+  {
+    "id_rekaman": "R009",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1061/(asce)co.1943-7862.0002153",
+    "jurnal": "Journal of Construction Engineering and Management",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R011",
+    "status": "NOT_RETRIEVED",
+    "detail": "gold",
+    "doi": "10.1109/access.2024.3513696",
+    "jurnal": "IEEE Access",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R014",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1109/tim.2023.3236321",
+    "jurnal": "IEEE Transactions on Instrumentation and Measurement",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R019",
+    "status": "NOT_RETRIEVED",
+    "detail": "gold",
+    "doi": "10.3390/sci6010005",
+    "jurnal": "Sci",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R021",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1080/24694452.2025.2467330",
+    "jurnal": "Annals of the American Association of Geographers",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R024",
+    "status": "LOCAL_CACHE",
+    "detail": "Docs/literature/J034.md",
+    "doi": "10.1016/j.jenvman.2019.07.024",
+    "jurnal": "Journal of Environmental Management",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R030",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1007/s42421-025-00132-6",
+    "jurnal": "Data Science for Transportation",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R034",
+    "status": "NOT_RETRIEVED",
+    "detail": "gold",
+    "doi": "10.1016/j.trip.2026.102027",
+    "jurnal": "Transportation Research Interdisciplinary Perspectives",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R035",
+    "status": "NOT_RETRIEVED",
+    "detail": "gold",
+    "doi": "10.1016/j.aej.2022.07.039",
+    "jurnal": "Alexandria Engineering Journal",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R036",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1057/s41289-025-00293-4",
+    "jurnal": "Urban Design International",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R038",
+    "status": "LOCAL_CACHE",
+    "detail": "Docs/literature/N001.md",
+    "doi": "10.3390/math11010186",
+    "jurnal": "Mathematics",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R039",
+    "status": "OA_TEXT_OK",
+    "detail": "PMC_HTML_PMC7921635 (58827 chars)",
+    "doi": "10.1038/s41598-021-84572-4",
+    "jurnal": "Scientific Reports",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R040",
+    "status": "LOCAL_CACHE",
+    "detail": "Docs/literature/J061.md",
+    "doi": "10.1038/s41598-025-17200-0",
+    "jurnal": "Scientific Reports",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R042",
+    "status": "PDF_OK",
+    "detail": "R042_Bharadwaj2023.pdf (6p)",
+    "doi": "10.17762/ijritcc.v11i7s.7030",
+    "jurnal": "International Journal on Recent and Innovation Trends in Computing and Communication",
+    "oa_status": "diamond"
+  },
+  {
+    "id_rekaman": "R046",
+    "status": "PDF_OK",
+    "detail": "R046_Xing2024.pdf (11p)",
+    "doi": "10.3389/frsc.2024.1430071",
+    "jurnal": "Frontiers in Sustainable Cities",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R051",
+    "status": "NOT_RETRIEVED",
+    "detail": "MDPI_HTML:0/HTTP Error 403: Forbidden; MDPI_XML:0/HTTP Error 403: Forbidden",
+    "doi": "10.3390/infrastructures11040132",
+    "jurnal": "Infrastructures",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R052",
+    "status": "NOT_RETRIEVED",
+    "detail": "TF_OA_HTML:0/HTTP Error 403: Forbidden",
+    "doi": "10.1080/20964471.2025.2600170",
+    "jurnal": "Big Earth Data",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R053",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1007/s10940-026-09655-9",
+    "jurnal": "Journal of Quantitative Criminology",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R056",
+    "status": "NOT_RETRIEVED",
+    "detail": "MDPI_HTML:0/HTTP Error 403: Forbidden; MDPI_XML:0/HTTP Error 403: Forbidden",
+    "doi": "10.3390/ijgi11090462",
+    "jurnal": "ISPRS International Journal of Geo-Information",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R057",
+    "status": "NOT_RETRIEVED",
+    "detail": "MDPI_HTML:0/HTTP Error 403: Forbidden; MDPI_XML:0/HTTP Error 403: Forbidden",
+    "doi": "10.3390/buildings15132298",
+    "jurnal": "Buildings",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R058",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1016/j.apgeog.2026.104125",
+    "jurnal": "Applied Geography",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R059",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1109/tsmc.2025.3541795",
+    "jurnal": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R061",
+    "status": "OA_TEXT_OK",
+    "detail": "PMC_HTML_PMC9564970 (77356 chars)",
+    "doi": "10.3390/ijerph191912095",
+    "jurnal": "International Journal of Environmental Research and Public Health",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R062",
+    "status": "NOT_RETRIEVED",
+    "detail": "hybrid",
+    "doi": "10.1111/tgis.13208",
+    "jurnal": "Transactions in GIS",
+    "oa_status": "hybrid"
+  },
+  {
+    "id_rekaman": "R063",
+    "status": "NOT_RETRIEVED",
+    "detail": "MDPI_HTML:0/HTTP Error 403: Forbidden; MDPI_XML:0/HTTP Error 403: Forbidden",
+    "doi": "10.3390/ijgi9020098",
+    "jurnal": "ISPRS International Journal of Geo-Information",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R064",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1016/j.compenvurbsys.2025.102348",
+    "jurnal": "Computers, Environment and Urban Systems",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R067",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1007/s11760-025-04222-4",
+    "jurnal": "Signal, Image and Video Processing",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R069",
+    "status": "PDF_OK",
+    "detail": "R069_Feng2026.pdf (20p)",
+    "doi": "10.15666/aeer/2405_99299948",
+    "jurnal": "Applied Ecology and Environmental Research",
+    "oa_status": "diamond"
+  },
+  {
+    "id_rekaman": "R070",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.1177/23998083251326772",
+    "jurnal": "Environment and Planning B: Urban Analytics and City Science",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R072",
+    "status": "OA_TEXT_OK",
+    "detail": "PMC_HTML_PMC7472390 (75957 chars)",
+    "doi": "10.3390/s20164587",
+    "jurnal": "Sensors (Switzerland)",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R074",
+    "status": "NOT_RETRIEVED",
+    "detail": "SPRINGER_OA_HTML:SHORT(335)",
+    "doi": "10.1007/s00138-023-01484-1",
+    "jurnal": "Machine Vision and Applications",
+    "oa_status": "hybrid"
+  },
+  {
+    "id_rekaman": "R075",
+    "status": "NOT_RETRIEVED",
+    "detail": "MDPI_HTML:0/HTTP Error 403: Forbidden; MDPI_XML:0/HTTP Error 403: Forbidden",
+    "doi": "10.3390/app13042249",
+    "jurnal": "Applied Sciences (Switzerland)",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R077",
+    "status": "PDF_OK",
+    "detail": "R077_Hu2023.pdf (36p)",
+    "doi": "10.1016/j.isprsjprs.2023.08.017",
+    "jurnal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "oa_status": "green"
+  },
+  {
+    "id_rekaman": "R081",
+    "status": "NOT_RETRIEVED",
+    "detail": "ESP_OA:0/HTTP Error 403: Forbidden",
+    "doi": "10.59429/esp.v10i11.4236",
+    "jurnal": "Environment and Social Psychology",
+    "oa_status": "diamond"
+  },
+  {
+    "id_rekaman": "R082",
+    "status": "PDF_OK",
+    "detail": "KSII_OA_PDF (15p)",
+    "doi": "10.3837/tiis.2025.03.018",
+    "jurnal": "KSII Transactions on Internet and Information Systems",
+    "oa_status": "diamond"
+  },
+  {
+    "id_rekaman": "R086",
+    "status": "NOT_RETRIEVED",
+    "detail": "gold",
+    "doi": "10.1016/j.dajour.2023.100283",
+    "jurnal": "Decision Analytics Journal",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R087",
+    "status": "PDF_OK",
+    "detail": "FIGSHARE_OA_PDF (21p)",
+    "doi": "10.1080/24694452.2022.2114417",
+    "jurnal": "Annals of the American Association of Geographers",
+    "oa_status": "green"
+  },
+  {
+    "id_rekaman": "R088",
+    "status": "NOT_RETRIEVED",
+    "detail": "",
+    "doi": "10.7848/ksgpc.2025.43.2.283",
+    "jurnal": "Journal of the Korean Society of Surveying, Geodesy, Photogrammetry and Cartography",
+    "oa_status": "closed"
+  },
+  {
+    "id_rekaman": "R089",
+    "status": "NOT_RETRIEVED",
+    "detail": "gold",
+    "doi": "10.3390/land15081402",
+    "jurnal": "Land",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R091",
+    "status": "OA_TEXT_OK",
+    "detail": "PMC_HTML_PMC7504319 (60304 chars)",
+    "doi": "10.3390/ijerph17176359",
+    "jurnal": "International Journal of Environmental Research and Public Health",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R093",
+    "status": "OA_TEXT_OK",
+    "detail": "PMC_HTML_PMC10570349 (72414 chars)",
+    "doi": "10.1038/s41598-023-44551-3",
+    "jurnal": "Scientific Reports",
+    "oa_status": "gold"
+  },
+  {
+    "id_rekaman": "R095",
+    "status": "PMC_XML_OK",
+    "detail": "EuropePMC PMC6111250",
+    "doi": "10.3390/s18082484",
+    "jurnal": "Sensors (Switzerland)",
+    "oa_status": "gold"
+  }
+]

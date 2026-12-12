@@ -1,0 +1,15 @@
+{
+  "scopus_total": 96,
+  "ieee_per_file": {
+    "F4_ieee_20261204_S2_A1.ris": 18,
+    "F4_ieee_20261204_S2_A2.ris": 3
+  },
+  "ieee_total": 21,
+  "total_teridentifikasi": 117,
+  "duplikat_dihapus": 4,
+  "duplikat_via_doi": 4,
+  "duplikat_via_judul": 0,
+  "rekaman_unik_disaring": 113,
+  "unik_dari_ieee_saja": 17,
+  "tumpang_tindih_scopus_ieee": 4
+}

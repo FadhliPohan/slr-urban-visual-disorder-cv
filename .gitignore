@@ -1,0 +1,16 @@
+# Never commit copyrighted full-text PDFs or manuscript drafts
+pdf/
+*.pdf
+*.docx
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

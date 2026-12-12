@@ -1,0 +1,1 @@
+("billboard" OR "signboard" OR "overhead cable" OR "overhead wire" OR "utility pole" OR "graffiti") AND ("street view" OR "street-level" OR "streetscape" OR "roadside") AND ("deep learning" OR "computer vision" OR "object detection" OR "semantic segmentation" OR "YOLO")

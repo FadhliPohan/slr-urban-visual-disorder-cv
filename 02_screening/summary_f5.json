@@ -1,0 +1,17 @@
+{
+  "total_disaring": 113,
+  "lolos_ke_teks_penuh_final": 40,
+  "dieksklusi_judul_abstrak_final": 73,
+  "eksklusi_per_kode_final": {
+    "EC2": 4,
+    "EC3": 7,
+    "EC4": 3,
+    "EC5": 1,
+    "EC6": 1,
+    "EC7": 7,
+    "EC8": 1,
+    "EC9": 49
+  },
+  "sampel_validasi_pemilik": 32,
+  "jumlah_ketidaksepakatan_pra_rekonsiliasi": 7
+}

@@ -1,0 +1,9 @@
+id_pencarian,fase,tanggal,database,antarmuka,berkas_string,filter_diterapkan,jumlah_hasil,jumlah_diekspor,berkas_ekspor,pelaksana,catatan
+F2-01,F2,2026-12-04,scopus,langsung,F2_review_scopus.txt,-,108,108,F2_scopus_20261204_R1.csv,AI+MFDI,-
+F3-01,F3,2026-12-04,scopus,langsung,F3_seed_kontrol_scopus.txt,-,6,6,F3_scopus_20261204_kontrol.csv,AI+MFDI,semua 6 DOI muncul
+F3-02,F3,2026-12-04,scopus,langsung,F3_seed_scopus_v1b.txt,-,6,6,F3_scopus_20261204_seed.csv,AI+MFDI,semua 6 DOI muncul; revisi sintaks dari F3_seed_scopus.txt (neighbo*rhood* -> neighborhood* OR neighbourhood*) atas izin pemilik
+F3-03,F3,2026-12-04,scopus,langsung,S1b_scopus.txt,-,657,100,F3_scopus_20261204_S1_top100.csv,AI+MFDI,urut Relevance ekspor 100 teratas; presisi sampel 6-9 persen; revisi ke S2
+F3-04,F3,2026-12-04,scopus,langsung,F3_seed_S2_scopus.txt,-,6,6,F3_scopus_20261204_S2_seed.csv,AI+MFDI,semua 6 DOI muncul pada string S2
+F4-01,F4,2026-12-04,scopus,langsung,S2_scopus.txt,-,96,96,F4_scopus_20261204_S2.csv,AI+MFDI,pencarian final Scopus; 6/6 seed dan 13/13 studi relevan S1b tertangkap
+F4-02a,F4,2026-12-04,ieee,langsung,S2_ieee_A1.txt,Journals; 2015-2026,18,18,F4_ieee_20261204_S2_A1.ris,AI+MFDI,sebelum filter 101 hasil (71 Conf; 29 Jour; 1 Mag); ekspor RIS Citation+Abstract via ieeexplore.ieee.org (proxy perpustakaan universitas ditolak WAF)
+F4-02b,F4,2026-12-04,ieee,langsung,S2_ieee_A2.txt,Journals; 2015-2026,3,3,F4_ieee_20261204_S2_A2.ris,AI+MFDI,sebelum filter 25 hasil (22 Conf; 3 Jour); ekspor RIS Citation+Abstract via ieeexplore.ieee.org

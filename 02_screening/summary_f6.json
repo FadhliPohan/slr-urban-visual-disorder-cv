@@ -1,0 +1,14 @@
+{
+  "sought_for_retrieval": 40,
+  "not_retrieved_EC11": 9,
+  "assessed_for_eligibility": 31,
+  "excluded_after_assessment": 10,
+  "excluded_by_code": {
+    "EC4": 1,
+    "EC11": 9,
+    "EC9": 4,
+    "EC8": 2,
+    "EC7": 3
+  },
+  "included_studies_db": 21
+}

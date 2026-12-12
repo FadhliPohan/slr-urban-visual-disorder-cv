@@ -1,0 +1,37 @@
+{
+  "sumber": "OpenAlex referenced_works (backward) + cites (forward) untuk SELURUH 23 studi (Putaran 1 S001-S013 + Putaran 2 S014-S023; paginasi penuh) + 1 studi primer salah-indeks F2-01 (Oliveira et al., 2022)",
+  "backward_refs_raw": 818,
+  "backward_articles_2015_2026": 427,
+  "forward_articles_2015_2026_raw": 380,
+  "f2_misindexed_bonus": 1,
+  "unique_new_journal_candidates_dedup_vs_db": 743,
+  "off_topic_excluded_initial_screen": 703,
+  "strong_candidates_screened": 40,
+  "strong_excluded_title_abstract": 31,
+  "sought_for_retrieval": 9,
+  "not_retrieved_EC11": 1,
+  "assessed_for_eligibility": 8,
+  "excluded_fulltext_count": 4,
+  "excluded_fulltext_by_code": {
+    "EC9": 3,
+    "EC7": 1
+  },
+  "excluded_title_abstract_by_code": {
+    "EC8": 9,
+    "EC5": 1,
+    "EC7": 5,
+    "EC9": 11,
+    "EC10": 3,
+    "EC3": 2
+  },
+  "excluded_strong_by_code": {
+    "EC8": 9,
+    "EC5": 1,
+    "EC7": 6,
+    "EC9": 14,
+    "EC10": 3,
+    "EC3": 2,
+    "EC11": 1
+  },
+  "included_from_f7": 4
+}

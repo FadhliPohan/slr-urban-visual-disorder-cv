@@ -1,0 +1,1 @@
+("visual pollution" OR "urban physical disorder" OR "neighborhood physical disorder" OR "street clutter" OR "urban clutter" OR "illegal billboard" OR "illegal overhead cable" OR "tangled cable" OR "cable clutter") AND ("deep learning" OR "computer vision" OR "object detection" OR "semantic segmentation" OR "YOLO")
